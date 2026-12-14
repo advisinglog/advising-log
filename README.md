@@ -230,4 +230,5 @@ The local database seed includes pre-configured accounts across all four system 
 | 04 | `6631503039` | **Wilasinee Mangkorn** | ✅ QA / Test |
 | 05 | `6631503031` | **Pirisa Kitichai** | 📦 Product Owner |
 #   A d v i s i n g L o g  
+ #   A d v i s i n g L o g  
  
